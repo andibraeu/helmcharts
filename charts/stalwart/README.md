@@ -78,6 +78,23 @@ persistence:
   size: 10Gi
 ```
 
+## Upgrading from 2.0 to 2.1
+
+Chart 2.1 moves from Stalwart v1.1 to v1.2. The data store is upgraded
+automatically, but three manual steps are needed:
+
+1. Start once with the new permissions added to the default roles, then
+   remove the variable again:
+
+   ```yaml
+   extraEnv:
+     STALWART_UPDATE_ROLE_PERMISSIONS: "true"
+   ```
+
+2. Re-enter the credentials of SMTP relay routes in the new `auth` setting;
+   `authUsername` and `authSecret` are not carried over.
+3. Run a `SpamFilterMaintenance` task with `maintenanceType: updateRules`.
+
 ## Upgrading from 1.x to 2.0
 
 Chart 2.0 moves from Stalwart v0.16 to Stalwart v1. Stalwart v1 uses a new
