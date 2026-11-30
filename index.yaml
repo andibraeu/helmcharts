@@ -158,6 +158,32 @@ entries:
   music-assistant-server:
   - apiVersion: v2
     appVersion: 2.10.14
+    created: "2026-11-30T08:52:48.393913342Z"
+    description: Music Assistant is a free, opensource Media library manager that
+      connects to your streaming services and a wide range of connected speakers.
+    digest: 197161095c600cae84bff97f5d5cd5aaf09916db3fcc74463362ec5c8a81b3f8
+    home: https://github.com/andibraeu/helmcharts/tree/main/charts/music-assistant-server
+    icon: https://music-assistant.io/assets/icon.png
+    keywords:
+    - music-assistant
+    - music-assistant-server
+    - audio
+    - multiroom-audio
+    - home-automation
+    - smart-home
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - name: Andreas Bräu
+      url: https://blog.andi95.de
+    name: music-assistant-server
+    sources:
+    - https://github.com/music-assistant/server
+    type: application
+    urls:
+    - https://github.com/andibraeu/helmcharts/releases/download/music-assistant-server-2.1.12/music-assistant-server-2.1.12.tgz
+    version: 2.1.12
+  - apiVersion: v2
+    appVersion: 2.10.14
     created: "2026-11-30T08:44:16.475334045Z"
     description: Music Assistant is a free, opensource Media library manager that
       connects to your streaming services and a wide range of connected speakers.
@@ -755,6 +781,29 @@ entries:
     - https://github.com/andibraeu/helmcharts/releases/download/music-assistant-server-1.0.0/music-assistant-server-1.0.0.tgz
     version: 1.0.0
   opencloud:
+  - apiVersion: v2
+    appVersion: 9.2.0
+    created: "2026-11-30T08:52:48.692225116Z"
+    description: Helm chart for OpenCloud file sync and share without S3 or enterprise
+      dependencies
+    digest: 10d4fa42d82347ddac94df5f0e5151983a1c3ffb7d4299ed045d3285f56b8966
+    home: https://github.com/andibraeu/helmcharts/tree/main/charts/opencloud
+    keywords:
+    - opencloud
+    - file-sync
+    - file-share
+    - oidc
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - name: Andreas Bräu
+      url: https://blog.andi95.de
+    name: opencloud
+    sources:
+    - https://github.com/opencloud-eu/opencloud
+    type: application
+    urls:
+    - https://github.com/andibraeu/helmcharts/releases/download/opencloud-1.1.4/opencloud-1.1.4.tgz
+    version: 1.1.4
   - apiVersion: v2
     appVersion: 9.2.0
     created: "2026-11-19T23:01:21.186596051Z"
@@ -1386,4 +1435,4 @@ entries:
     urls:
     - https://github.com/andibraeu/helmcharts/releases/download/stalwart-1.0.0/stalwart-1.0.0.tgz
     version: 1.0.0
-generated: "2026-11-30T08:44:16.475478928Z"
+generated: "2026-11-30T08:52:48.69239602Z"
