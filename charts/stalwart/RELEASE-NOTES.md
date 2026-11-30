@@ -1,3 +1,21 @@
+## ⚠️ Action required: Stalwart v1.2
+
+Chart 2.1 ships Stalwart v1.2. When upgrading from chart 2.0.x (Stalwart v1.1):
+
+1. **Add the new role permissions.** Mail rules, junk e-mail lists, calendar
+   settings and Exchange need permissions that default roles created by an
+   earlier version lack. Upgrade with
+   `extraEnv.STALWART_UPDATE_ROLE_PERMISSIONS: "true"` and remove the variable
+   after the first successful start.
+2. **Re-enter SMTP relay credentials.** Relay routes that used `authUsername`
+   and `authSecret` lose their credentials; enter them again in the new `auth`
+   setting, otherwise outbound mail through the relay fails.
+3. **Update the spam filter rules** by running a `SpamFilterMaintenance` task
+   with `maintenanceType: updateRules`.
+
+See the [Stalwart release notes](https://github.com/stalwartlabs/stalwart/releases)
+for v1.2.0 to v1.2.2.
+
 ## ⚠️ Breaking change: Stalwart v1
 
 Chart 2.x ships Stalwart v1. Stalwart v1 uses a new database layout and
