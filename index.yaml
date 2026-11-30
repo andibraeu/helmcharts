@@ -157,6 +157,32 @@ entries:
     version: 0.5.0
   music-assistant-server:
   - apiVersion: v2
+    appVersion: 2.10.14
+    created: "2026-11-30T08:44:16.475334045Z"
+    description: Music Assistant is a free, opensource Media library manager that
+      connects to your streaming services and a wide range of connected speakers.
+    digest: b517af186197541d654135df6b9e9df40dc9ee77f36f6a79ed22221a19bd4d77
+    home: https://github.com/andibraeu/helmcharts/tree/main/charts/music-assistant-server
+    icon: https://music-assistant.io/assets/icon.png
+    keywords:
+    - music-assistant
+    - music-assistant-server
+    - audio
+    - multiroom-audio
+    - home-automation
+    - smart-home
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - name: Andreas Bräu
+      url: https://blog.andi95.de
+    name: music-assistant-server
+    sources:
+    - https://github.com/music-assistant/server
+    type: application
+    urls:
+    - https://github.com/andibraeu/helmcharts/releases/download/music-assistant-server-2.1.11/music-assistant-server-2.1.11.tgz
+    version: 2.1.11
+  - apiVersion: v2
     appVersion: 2.10.12
     created: "2026-11-19T23:00:00.266360372Z"
     description: Music Assistant is a free, opensource Media library manager that
@@ -1360,4 +1386,4 @@ entries:
     urls:
     - https://github.com/andibraeu/helmcharts/releases/download/stalwart-1.0.0/stalwart-1.0.0.tgz
     version: 1.0.0
-generated: "2026-11-21T11:05:34.660824657Z"
+generated: "2026-11-30T08:44:16.475478928Z"
