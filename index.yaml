@@ -1229,6 +1229,29 @@ entries:
     version: 1.0.0
   stalwart:
   - apiVersion: v2
+    appVersion: v1.2.2
+    created: "2026-11-30T21:41:02.932338642Z"
+    description: Helm chart for the Stalwart mail and collaboration server
+    digest: 33a822f96afebfabdc10ab66db409deea94d5a158b78d9320bbe4c364532e82d
+    home: https://stalw.art
+    keywords:
+    - stalwart
+    - mail
+    - smtp
+    - imap
+    - jmap
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - name: Andreas Bräu
+      url: https://blog.andi95.de
+    name: stalwart
+    sources:
+    - https://github.com/stalwartlabs/stalwart
+    type: application
+    urls:
+    - https://github.com/andibraeu/helmcharts/releases/download/stalwart-2.1.0/stalwart-2.1.0.tgz
+    version: 2.1.0
+  - apiVersion: v2
     appVersion: v1.1.1
     created: "2026-11-21T11:05:34.660640867Z"
     description: Helm chart for the Stalwart mail and collaboration server
@@ -1435,4 +1458,4 @@ entries:
     urls:
     - https://github.com/andibraeu/helmcharts/releases/download/stalwart-1.0.0/stalwart-1.0.0.tgz
     version: 1.0.0
-generated: "2026-11-30T08:52:48.69239602Z"
+generated: "2026-11-30T21:41:02.93240595Z"
