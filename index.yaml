@@ -808,6 +808,29 @@ entries:
     version: 1.0.0
   opencloud:
   - apiVersion: v2
+    appVersion: 9.3.0
+    created: "2026-12-10T17:21:42.27696356Z"
+    description: Helm chart for OpenCloud file sync and share without S3 or enterprise
+      dependencies
+    digest: 28386dc3a57363d874cef5473281e9ff2c787cd72070587313eefed71c89d43e
+    home: https://github.com/andibraeu/helmcharts/tree/main/charts/opencloud
+    keywords:
+    - opencloud
+    - file-sync
+    - file-share
+    - oidc
+    kubeVersion: '>=1.16.0-0'
+    maintainers:
+    - name: Andreas Bräu
+      url: https://blog.andi95.de
+    name: opencloud
+    sources:
+    - https://github.com/opencloud-eu/opencloud
+    type: application
+    urls:
+    - https://github.com/andibraeu/helmcharts/releases/download/opencloud-1.1.5/opencloud-1.1.5.tgz
+    version: 1.1.5
+  - apiVersion: v2
     appVersion: 9.2.0
     created: "2026-11-30T08:52:48.692225116Z"
     description: Helm chart for OpenCloud file sync and share without S3 or enterprise
@@ -1484,4 +1507,4 @@ entries:
     urls:
     - https://github.com/andibraeu/helmcharts/releases/download/stalwart-1.0.0/stalwart-1.0.0.tgz
     version: 1.0.0
-generated: "2026-12-10T17:20:40.447312132Z"
+generated: "2026-12-10T17:21:42.277119584Z"
